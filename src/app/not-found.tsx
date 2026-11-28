@@ -1,0 +1,2 @@
+import { PageHero, Button } from '@/components/ui';
+export default function NotFound(){return <><PageHero eyebrow="404 / A DIFFERENT DIRECTION" title="This page took" accent="a wrong turn." description="The page you’re looking for isn’t here. Let’s get you back to something useful."/><div className="container not-found-actions"><Button href="/">Back to home</Button><Button href="/projects" secondary>Explore our work</Button></div></>;}

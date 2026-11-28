@@ -1,0 +1,15 @@
+import Link from 'next/link';
+import { ArrowUpRight, ArrowRight, Plus } from 'lucide-react';
+import type { ReactNode } from 'react';
+import { JsonLd } from '@/lib/seo';
+import { site } from '@/config/site';
+import { AnimatedHeading, Magnetic } from './motion';
+export function Button({href,children,secondary=false,className=''}:{href:string;children:ReactNode;secondary?:boolean;className?:string}) {return <Link href={href} className={`button ${secondary?'button-secondary':''} ${className}`}>{children}<ArrowUpRight size={18} aria-hidden="true"/></Link>;}
+export function TextLink({href,children}:{href:string;children:ReactNode}) {return <Link className="text-link" href={href}>{children}<ArrowUpRight size={18} aria-hidden="true"/></Link>;}
+export function Eyebrow({children,light=false}:{children:ReactNode;light?:boolean}) {return <p className={`eyebrow ${light?'eyebrow-light':''}`}><span/>{children}</p>;}
+export function PageHero({eyebrow,title,accent,description}:{eyebrow:string;title:string;accent?:string;description:string}) {return <section className="page-hero container"><Eyebrow>{eyebrow}</Eyebrow><AnimatedHeading><h1>{title} {accent&&<em>{accent}</em>}</h1></AnimatedHeading><p className="hero-description">{description}</p><span className="hero-index" aria-hidden="true">W/S®</span><JsonLd data={{'@context':'https://schema.org','@type':'WebPage',name:`${title}${accent?` ${accent}`:''}`,description,isPartOf:{'@id':`${site.url}/#website`}}}/></section>;}
+export function SectionHeading({label,title,children,href,link='Explore more'}:{label:string;title:string;children?:ReactNode;href?:string;link?:string}) {return <div className="section-heading"><div><Eyebrow>{label}</Eyebrow><h2>{title}</h2>{children&&<p>{children}</p>}</div>{href&&<TextLink href={href}>{link}</TextLink>}</div>;}
+export function FinalCTA({title='Your next big move starts here.',label="Let’s build something exceptional.",href='/contact'}:{title?:string;label?:string;href?:string}) {return <section className="container closing-cta"><Eyebrow>GOOD THINGS START WITH A CONVERSATION</Eyebrow><Link href={href}><h2>{title}</h2><Magnetic strength={0.35}><span className="cta-circle"><ArrowUpRight aria-hidden="true"/></span></Magnetic></Link><p>{label}</p></section>;}
+export function Tags({items}:{items:string[]}) {return <ul className="tags" aria-label="Capabilities">{items.map(i=><li key={i}>{i}</li>)}</ul>;}
+export function FAQ({items}:{items:{question:string;answer:string}[]}) {return <div className="faq">{items.map(i=><details key={i.question}><summary>{i.question}<Plus size={20} aria-hidden="true"/></summary><p>{i.answer}</p></details>)}</div>;}
+export function EmptyState({title,description,onReset}:{title:string;description:string;onReset?:()=>void}) {return <div className="empty-state"><span className="empty-symbol" aria-hidden="true">↗</span><h3>{title}</h3><p>{description}</p>{onReset&&<button type="button" className="text-link" onClick={onReset}>Reset filters <ArrowRight size={18}/></button>}</div>;}
