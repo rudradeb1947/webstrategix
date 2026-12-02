@@ -2,18 +2,12 @@
 import Link from 'next/link';
 import { ArrowDown, ArrowUpRight, Code2, CreditCard, MessageCircle } from 'lucide-react';
 import { motion, useMotionValue, useReducedMotion, useSpring, useTransform } from 'motion/react';
-import { Fragment } from 'react';
 import type { CSSProperties, PointerEvent, ReactNode } from 'react';
 import type { Project } from '@/features/projects/types';
 import { BrowserFrame } from './browser-frame';
 import { AnimatedCounter } from './animated-counter';
 import { Magnetic } from './motion';
-
-/** Splits a phrase into masked words that rise in sequence on first paint (pure CSS, no hydration wait). */
-function Words({text,start,className=''}:{text:string;start:number;className?:string}){
-  const words=text.split(' ');
-  return <>{words.map((w,i)=><Fragment key={i}><span className={`hx-word ${className}`}><span style={{'--d':`${start+i*0.07}s`} as CSSProperties}>{w}</span></span>{i<words.length-1&&' '}</Fragment>)}</>;
-}
+import { Atmosphere, Words, trackSpotlight } from './hero-kit';
 
 /** The home hero: editorial headline on the left, the real portfolio as a tilting 3D deck on the right. */
 export function HomeHero({projects,disciplines}:{projects:Project[];disciplines:number}){
@@ -23,10 +17,8 @@ export function HomeHero({projects,disciplines}:{projects:Project[];disciplines:
   const rotateY=useTransform(sx,v=>-14+v*9);
   const rotateX=useTransform(sy,v=>7-v*7);
   const move=(e:PointerEvent<HTMLElement>)=>{
-    if(e.pointerType!=='mouse')return;
-    const r=e.currentTarget.getBoundingClientRect();
-    e.currentTarget.style.setProperty('--hx-mx',`${e.clientX-r.left}px`);e.currentTarget.style.setProperty('--hx-my',`${e.clientY-r.top}px`);
-    if(reduced)return;px.set((e.clientX-r.left)/r.width-0.5);py.set((e.clientY-r.top)/r.height-0.5);
+    trackSpotlight(e);
+    if(e.pointerType!=='mouse'||reduced)return;const r=e.currentTarget.getBoundingClientRect();px.set((e.clientX-r.left)/r.width-0.5);py.set((e.clientY-r.top)/r.height-0.5);
   };
   const leave=()=>{px.set(0);py.set(0);};
   // Deck order: back, main, front. Falls back gracefully if fewer projects exist.
@@ -34,7 +26,7 @@ export function HomeHero({projects,disciplines}:{projects:Project[];disciplines:
   const names=projects.map(p=>p.title);
   const shipped=names.length>1?`${names.slice(0,-1).join(', ')} & ${names.at(-1)}`:names[0];
   return <section className="hx" onPointerMove={move} onPointerLeave={leave}>
-    <div className="hx-bg" aria-hidden="true"><span className="hx-aurora hx-aurora-a"/><span className="hx-aurora hx-aurora-b"/><span className="hx-aurora hx-aurora-c"/><span className="hx-grid"/><span className="hx-spot"/><span className="hx-grain"/></div>
+    <Atmosphere/>
     <div className="container hx-inner">
       <div className="hx-copy">
         <Link href="#work" className="hx-badge"><i aria-hidden="true"/><span><b>Recently shipped</b>{shipped}</span><ArrowUpRight size={14} aria-hidden="true"/></Link>

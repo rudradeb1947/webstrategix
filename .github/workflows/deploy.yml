@@ -1,0 +1,49 @@
+# Builds the static site and publishes ONLY the finished files (out/) to the `deploy` branch.
+# Hostinger's Git deployment copies a branch as-is and cannot run `npm run build`,
+# so Hostinger should be connected to the `deploy` branch, not `main`.
+name: Build and publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm run typecheck
+
+      - name: Build static export
+        run: npm run build
+        env:
+          NEXT_PUBLIC_SITE_URL: https://webstrategix.in
+          # Optional: set a repository variable CONTACT_EMAIL (Settings → Secrets and variables → Actions → Variables).
+          NEXT_PUBLIC_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+
+      - run: npm run verify
+
+      - name: Publish out/ to the deploy branch
+        working-directory: out
+        run: |
+          git init -q -b deploy
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Deploy ${GITHUB_SHA::7}"
+          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" deploy

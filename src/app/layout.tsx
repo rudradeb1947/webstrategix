@@ -9,6 +9,7 @@ import './globals.css';
 import './premium.css';
 import './experience.css';
 import './hero.css';
+import './work.css';
 import { Header, Footer } from '@/components/layout';
 import { JsonLd } from '@/lib/seo';
 import { SmoothScroll } from '@/components/smooth-scroll';

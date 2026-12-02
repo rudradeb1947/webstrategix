@@ -1,5 +1,15 @@
-import { PageHero, FinalCTA } from '@/components/ui';
+import { FinalCTA } from '@/components/ui';
 import { ProjectExplorer } from '@/components/filters';
-import { metadata as makeMetadata } from '@/lib/seo';
+import { WorkHero } from '@/components/work-hero';
+import { getProjects } from '@/features/projects/repository';
+import { metadata as makeMetadata, JsonLd } from '@/lib/seo';
+import { site } from '@/config/site';
 export const metadata=makeMetadata('Selected work','Learning platforms, restaurant software and brand websites designed and built by WebStrategix, from TrainifyHub to SpinDine and Sudhra.','/projects');
-export default function Projects(){return <><PageHero eyebrow="STRATEGY, IN PRACTICE" title="Selected Work." accent="Real Products." description="Platforms, products and websites we have designed and built end to end — each one shaped by strategy, creativity and technology."/><section className="container portfolio-section"><ProjectExplorer/></section><FinalCTA title="Your vision could be next."/></>;}
+export default function Projects(){
+  return <>
+    <WorkHero projects={getProjects()}/>
+    <section className="container portfolio-section"><ProjectExplorer/></section>
+    <FinalCTA title="Your vision could be next."/>
+    <JsonLd data={{'@context':'https://schema.org','@type':'CollectionPage',name:'Selected Work. Real Products.',description:'Platforms, products and websites designed and built end to end by WebStrategix.',isPartOf:{'@id':`${site.url}/#website`},hasPart:getProjects().map(p=>({'@type':'CreativeWork',name:p.title,url:`${site.url}/projects/${p.slug}/`}))}}/>
+  </>;
+}

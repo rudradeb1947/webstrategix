@@ -6,6 +6,7 @@ V3 replaces the fictional concept projects with shipped work (TrainifyHub, SpinD
 
 - **Portfolio**: `src/features/projects/data.ts` now holds real projects. New optional fields on `Project`: `sector`, `tagline`, `domain`, `accent` (brand colour for glows), `highlights`, and `stack` (grouped technologies). Screenshots live in `public/images/projects/*.webp`. Filter buttons only appear for categories that contain work.
 - **Home hero** (`src/components/home-hero.tsx`, `src/app/hero.css`): a full-viewport hero that sits beneath the floating nav. Behind it are a drifting gold aurora, a masked grid, film grain and a cursor spotlight. The headline rises in word by word and the gold words shimmer. The right side is a 3D deck of the real project screenshots that tilts with the pointer, with floating capability chips. The stats come from the content repositories (number of projects, number of services). The entrance animation is pure CSS so it plays before hydration, and the global reduced-motion rule turns it off.
+- **Projects page** (`src/components/work-hero.tsx`, `src/app/work.css`): uses the same atmosphere as the home hero (shared through `src/components/hero-kit.tsx`). A live preview panel cycles through the projects every 4.2 s with a progress line, pauses on hover or focus, and switches when you hover a row in the index. The stats are calculated from the project data. The filter is a segmented control with a sliding pill and per-category counts. Cards (`project-card.tsx` + `tilt.tsx`) tilt toward the pointer with a soft glare, and show their number and top technologies.
 - **Home showcase** (`src/components/work-showcase.tsx`): project cards in browser frames. On desktop viewports at least 1024×760 they pin and stack, with earlier cards receding as the next arrives. Scale and shade are scroll-linked Motion values passed as CSS variables, so React doesn't re-render while scrolling. Smaller screens get a plain stacked layout.
 - **Case studies** (`src/app/projects/[slug]/page.tsx`): an accent-tinted hero, a live-site link, a framed cover, "What we built" highlight cards and a grouped stack grid.
 - **Smooth scrolling** (`src/components/smooth-scroll.tsx`): Lenis inertial wheel scrolling on the native document, so sticky positioning, `useScroll`, find-in-page and scroll restoration still work. Touch scrolling stays native. Lenis is disabled under `prefers-reduced-motion`, and open `<dialog>`s scroll natively.
@@ -30,6 +31,15 @@ Interactive additions are small client components:
 The V2 presentation layer is `src/app/premium.css`; the original base stylesheet remains in place. No new packages, backend, external fonts, scroll-hijacking libraries, or global application state were added. The Open Graph bitmap and favicon follow the refined gold palette. Core Web Vitals remain targets; no field-performance results are asserted.
 
 A complete frontend for WebStrategix, built with Next.js App Router, React, TypeScript, Tailwind CSS v4, Motion, React Hook Form, and Zod. The production build statically generates the public pages into `out/`; Django, a database, and a contact provider are deliberately not connected.
+
+## Deployment (Hostinger)
+
+Hostinger's Git deployment copies a branch as-is; it cannot run `npm run build`. The workflow in `.github/workflows/deploy.yml` therefore builds on every push to `main`, with `NEXT_PUBLIC_SITE_URL=https://webstrategix.in`, runs the type check and `npm run verify`, and force-pushes only the finished `out/` folder to the `deploy` branch.
+
+- In hPanel → Advanced → GIT, the repository must use the **`deploy`** branch, with `public_html` as the install path. That folder must be empty for the first deployment.
+- Auto-deployment pulls `deploy` whenever the workflow updates it. Don't commit to `deploy` by hand.
+- `public/.htaccess` is copied into the export. It forces HTTPS, redirects `/page` to `/page/`, serves `404.html`, and sets cache lifetimes. The hashed `/_next/static` assets are cached for a year; HTML and route payloads always revalidate.
+- Optional: set a repository variable `CONTACT_EMAIL` (Settings → Secrets and variables → Actions → Variables) to publish a contact email.
 
 ## Run locally
 
