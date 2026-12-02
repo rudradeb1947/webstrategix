@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://webstrategix.in
+Sitemap: https://webstrategix.in/sitemap.xml

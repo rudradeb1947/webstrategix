@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/0v3so7_xk6817.css","style"]
+:HL["/_next/static/chunks/1w2mifz0vibya.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"trainifyhub","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"projects","h":131168,"c":"$Q2"}]]
+0:{"b":"gRxXzTH3cYtXDxph4vpXm","t":{"t":{"s":"","h":131156,"c":"$Q1"}}}

@@ -1,0 +1,59 @@
+1:"/_next/static/chunks/1ua2kfq9s-me6.js"
+2:"/_next/static/chunks/2zjlfevpiflkr.js"
+3:"/_next/static/chunks/1g804imo1tj0q.js"
+4:"LoadingBoundaryProvider"
+5:I[39756,["$1","$2","$3"],"$4"]
+6:"$Sreact.fragment"
+7:I[52504,["$1","$2","$3"],"SmoothScroll"]
+8:I[96499,["$1","$2","$3"],"Header"]
+9:I[39756,["$1","$2","$3"],"default"]
+a:"/_next/static/chunks/0-0a5p3qu_iyu.js"
+b:I[58298,["$1","$2","$3","$a"],"default"]
+c:I[43494,["$1","$2","$3"],"PageTransition"]
+d:I[37457,["$1","$2","$3"],"default"]
+e:I[43494,["$1","$2","$3"],"AnimatedHeading"]
+f:I[22016,["$1","$2","$3"],""]
+10:I[96499,["$1","$2","$3"],"Footer"]
+1b:"ViewportBoundary"
+1c:I[97367,["$1","$2","$3"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[97367,["$1","$2","$3"],"$1d"]
+1f:"$Sreact.suspense"
+:HL["/_next/static/chunks/0v3so7_xk6817.css","style"]
+:HL["/_next/static/chunks/1w2mifz0vibya.css","style"]
+12:X
+15:X
+15:C
+16:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$6","c",{"children":[[["$","section",null,{"className":"page-hero container","children":[["$","p",null,{"className":"eyebrow ","children":[["$","span",null,{}],"CLEAR BY DESIGN"]}],["$","$Le",null,{"children":["$","h1",null,{"children":["Privacy"," ",["$","em",null,{"children":"information."}]]}]}],["$","p",null,{"className":"hero-description","children":"How this version of the WebStrategix website handles your information."}],["$","span",null,{"className":"hero-index","aria-hidden":"true","children":"W/S®"}],"$L17"]}],"$L18"],null,"$L19"]}],"p":"$@1a","v":null,"s":"$12"}}]]
+13:[["children",{"s":"privacy","h":96,"d":{"r":["$","$6","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@14","v":"$15","s":"$12"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":84,"d":{"r":["$","$L5",null,{"loading":[["$","div","l",{"className":"container loading-state","role":"status","children":[["$","span",null,{"className":"loading-line"}],["$","p",null,{"children":"Bringing things into focus…"}]]}],[],null],"children":["$","$6","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0v3so7_xk6817.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1w2mifz0vibya.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1ua2kfq9s-me6.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2zjlfevpiflkr.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1g804imo1tj0q.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.classList.add('js')"}}]}],["$","body",null,{"children":[["$","$L7",null,{}],["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","$L8",null,{}],["$","main",null,{"id":"main","tabIndex":-1,"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$b","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/0-0a5p3qu_iyu.js","async":true}]],"template":["$","$Lc",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":[[["$","section",null,{"className":"page-hero container","children":[["$","p",null,{"className":"eyebrow ","children":[["$","span",null,{}],"404 / A DIFFERENT DIRECTION"]}],["$","$Le",null,{"children":["$","h1",null,{"children":["This page took"," ",["$","em",null,{"children":"a wrong turn."}]]}]}],["$","p",null,{"className":"hero-description","children":"The page you’re looking for isn’t here. Let’s get you back to something useful."}],["$","span",null,{"className":"hero-index","aria-hidden":"true","children":"W/S®"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"This page took a wrong turn.\",\"description\":\"The page you’re looking for isn’t here. Let’s get you back to something useful.\",\"isPartOf\":{\"@id\":\"https://webstrategix.in/#website\"}}"}}]]}],["$","div",null,{"className":"container not-found-actions","children":[["$","$Lf",null,{"href":"/","className":"button  ","children":["Back to home",["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}],["$","$Lf",null,{"href":"/projects","className":"button button-secondary ","children":["Explore our work",["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}]]}]],[]]}]}],["$","$L10",null,{}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://webstrategix.in/#organization\",\"name\":\"WebStrategix\",\"url\":\"https://webstrategix.in\",\"logo\":\"https://webstrategix.in/branding/webstrategix-logo.jpg\",\"sameAs\":[]},{\"@type\":\"WebSite\",\"@id\":\"https://webstrategix.in/#website\",\"name\":\"WebStrategix\",\"url\":\"https://webstrategix.in\",\"publisher\":{\"@id\":\"https://webstrategix.in/#organization\"}}]}"}}]]}]]}]]}]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$6","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#07080a"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy information | WebStrategix"}],["$","meta","1",{"name":"description","content":"How this frontend handles your enquiry, browser interactions, and personal information."}],["$","meta","2",{"name":"robots","content":"index, follow"}],"$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$12"}},"a":"$@31","u":"$@32","b":"gRxXzTH3cYtXDxph4vpXm"}
+33:I[97367,["$1","$2","$3"],"OutletBoundary"]
+35:I[27201,["$1","$2","$3"],"IconMark"]
+17:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Privacy information.\",\"description\":\"How this version of the WebStrategix website handles your information.\",\"isPartOf\":{\"@id\":\"https://webstrategix.in/#website\"}}"}}]
+18:["$","article",null,{"className":"container legal-body","children":[["$","p",null,{"className":"editorial-note","children":"Current frontend information · Updated 16 November 2026. Review this notice before introducing enquiry storage, analytics, or other external services."}],["$","h2",null,{"children":"Project enquiries"}],["$","p",null,{"children":"The enquiry form validates the information you enter in your browser. This version does not send form submissions to a server or store them in a database. You can prepare an email draft, when an official destination is configured, or copy and download the enquiry yourself."}],["$","h2",null,{"children":"Your email app"}],["$","p",null,{"children":"If you open an email draft, the details you entered are passed to your chosen email application. You decide whether to send the message. Your email provider’s privacy terms apply to that service."}],["$","h2",null,{"children":"Cookies and analytics"}],["$","p",null,{"children":"This frontend does not add analytics, advertising cookies, or tracking pixels. Your hosting provider may process ordinary request information such as IP addresses and server logs. Hosting arrangements must be reviewed before publication."}],["$","h2",null,{"children":"Local interactions"}],["$","p",null,{"children":"Filters, search, and gallery controls run in your current browser session. This website does not persist your form details in local storage."}],["$","h2",null,{"children":"External links"}],["$","p",null,{"children":"External services have their own policies. Review those policies when you leave this site."}],["$","h2",null,{"children":"Questions"}],["$","p",null,{"children":"The official privacy contact has not yet been configured. It must be added before public launch."}]]}]
+19:["$","$L33",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@34"}]}]
+20:["$","link","3",{"rel":"canonical","href":"https://webstrategix.in/privacy/"}]
+21:["$","meta","4",{"property":"og:title","content":"Privacy information — WebStrategix"}]
+22:["$","meta","5",{"property":"og:description","content":"How this frontend handles your enquiry, browser interactions, and personal information."}]
+23:["$","meta","6",{"property":"og:url","content":"https://webstrategix.in/privacy/"}]
+24:["$","meta","7",{"property":"og:site_name","content":"WebStrategix"}]
+25:["$","meta","8",{"property":"og:image","content":"https://webstrategix.in/branding/social-card.png"}]
+26:["$","meta","9",{"property":"og:image:width","content":"1200"}]
+27:["$","meta","10",{"property":"og:image:height","content":"630"}]
+28:["$","meta","11",{"property":"og:image:alt","content":"Privacy information"}]
+29:["$","meta","12",{"property":"og:type","content":"website"}]
+2a:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+2b:["$","meta","14",{"name":"twitter:title","content":"Privacy information"}]
+2c:["$","meta","15",{"name":"twitter:description","content":"How this frontend handles your enquiry, browser interactions, and personal information."}]
+2d:["$","meta","16",{"name":"twitter:image","content":"https://webstrategix.in/branding/social-card.png"}]
+2e:["$","link","17",{"rel":"icon","href":"/branding/favicon.svg"}]
+2f:["$","$L35","18",{}]
+12:300
+34:null
+32:true
+12:C
+31:0
+14:"$undefined"
+11:"$undefined"
+30:"$undefined"
+1a:"$undefined"
